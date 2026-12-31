@@ -1,13 +1,6 @@
 # Hi, I'm Lausten 👋
 
-I build small, self-contained tools — single HTML files, no accounts, no
-backend. Everything below runs entirely in your browser; where a tool talks
-to an LLM at all, that's either your own API key called directly from the
-page, or — for most of these — a passcode-gated hosted version that
-routes through a small proxy of mine instead. These are personal projects
-I build and use myself, at varying stages of maturity — Note Goat, Distill,
-U/I, and Project Manager have been stable for a while; Archive Mole's AI
-assistant and In Your Base are newer and still changing.
+All of my tools started as something I wanted, needed, or was curious about. I'm not a programmer by background. I'm learning by making them.
 
 ## <img src="assets/icons/archive-mole.png" width="24" height="24" align="top"> [Archive Mole](https://github.com/laustenfaund/Archive_Mole)
 A local, offline reader for your ChatGPT and Claude conversation exports —
